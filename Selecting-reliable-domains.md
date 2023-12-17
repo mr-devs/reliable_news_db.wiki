@@ -6,7 +6,7 @@ Overall, we first merge the data mentioned above to automatically identify 50 hi
 
 ### Identifying the top 50 reliable and popular domains
 
-1. Select only US domains with a NewsGuard score of 100.
+1. Select only US domains with a NewsGuard score that is greater than or equal to 95.
 2. Merge this list with the Tranco list of 1 million domains.
 3. Take the top 50 from this merged list.
 
@@ -24,4 +24,7 @@ Then we selected:
 
 Note some important exceptions:
 1. News aggregator sites like news.google.com, news.yahoo.com, msn.com, etc. are excluded. This is because these domains may introduce less reliable news sources to our database due to their aggregation process.
-2. We replace marketwatch.com from the center-right list with newsweek.com as the former's coverage is highly focused on financial topics. We prefer newsweek.com to allow equally-broad coverage of topics on both the left and the right.
+2. We do not include investopedia.com and instead, as this source's coverage is highly focused on financial topics. We instead include thecoversation.com.
+3. We skip marketwatch.com and fortune.com from the center-right list and instead include newsweek.com as the former's coverage is highly focused on financial topics. We instead include newsweek.com.
+
+> Points 2 and 3 are employed to allow for a broader list of covered topics (as opposed focusing on financial news).
