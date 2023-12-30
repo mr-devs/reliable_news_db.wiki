@@ -17,6 +17,7 @@ After these steps, the manual selection process begins as detailed below.
 We wanted to create a small list of largely unbiased news sources that also include popular domains from the left and the right (with respect to US politics).
 NewsGuard provides an "Orientation" category however it is very limited (i.e., many domains do not have a label).
 Instead, we manually collected the MBFC bias ratings for the top 50 domains (from step three above).
+
 Then we selected:
 - the highest-ranked five domains with the "least-biased" label
 - the highest-ranked three domains with the "center-left" label
@@ -27,9 +28,10 @@ Note some important exceptions:
 2. Financial or consumer-focused news sites are excluded to ensure that our reliable news sources cover a broad set of topics.
 3. We attempt to limit the inclusion of British organizations (with strong US presence) to one per category.
 
-These exclusions lead to the below sources being left out for each category and replaced with those in the final list:
-    - least-biased: cnet.com and investopedia.com
-    - left-center: msn.com and bbc.com
-    - center-right: marketwatch.com and fortune.com 
-
 > Points 2 and 3 are employed to allow for a broader list of covered topics (as opposed to, e.g., focusing only on financial news).
+
+These exclusions lead to the below sources being left out for each category and replaced with those in the final list:
+- least-biased: cnet.com and investopedia.com
+- left-center: msn.com and bbc.com
+- center-right: marketwatch.com and fortune.com 
+
