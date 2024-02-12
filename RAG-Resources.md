@@ -1,6 +1,7 @@
 
 ### Courses
 - [Advanced Retrieval for AI with Chroma](https://learn.deeplearning.ai/advanced-retrieval-for-ai): DeepLearning.AI (very good quick start, with interactive code)
+    - [Matt's Notes](https://publish.obsidian.md/mrd-brain/Knowledge+Base/Artificial+Intelligence/Retrieval+Augmented+Generation)
 - [LangChain RAG from Scratch (YouTube Playlist)](https://youtube.com/playlist?list=PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x&si=vZnxmqk9F1k_hm1E): The first few videos are not helpful (as of 2024-02-12). More advanced methods are supposed to come out in the future. Note that the code examples provided here are not transferable to the above as LangChain != Chroma
 
 ### Webpages
