@@ -7,3 +7,6 @@
 ### Webpages
 - [Hierarchical Navigable Small Worlds (HNSW): Advanced Vector Search](https://www.pinecone.io/learn/series/faiss/hnsw/): This is a book for Facbook's Python package [`faiss`](https://ai.meta.com/tools/faiss/) (Facebook AI Similarity Search). 
 - [The Basics of AI-Powered (Vector) Search](https://cameronrwolfe.substack.com/p/the-basics-of-ai-powered-vector-search): Cameron Wolfe, Director of AI at Rebuy Engine, Rice University PhD
+
+### Methods
+- [Query Expansion](https://arxiv.org/abs/2305.03653)
